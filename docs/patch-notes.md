@@ -81,3 +81,4 @@
 - patch 80 — hum-needle — a tiny music finder
 - patch 81 — hum-needle — a tiny music finder
 - patch 82 — hum-needle — a tiny music finder
+- patch 83 — hum-needle — a tiny music finder
