@@ -40,3 +40,4 @@
 - patch 39 — hum-needle — a tiny music finder
 - patch 40 — hum-needle — a tiny music finder
 - patch 41 — hum-needle — a tiny music finder
+- patch 42 — hum-needle — a tiny music finder
