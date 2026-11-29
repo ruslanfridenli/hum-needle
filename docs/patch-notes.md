@@ -77,3 +77,4 @@
 - patch 76 — hum-needle — a tiny music finder
 - patch 77 — hum-needle — a tiny music finder
 - patch 78 — hum-needle — a tiny music finder
+- patch 79 — hum-needle — a tiny music finder
