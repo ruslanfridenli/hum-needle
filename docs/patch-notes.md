@@ -16,3 +16,4 @@
 - patch 15 — hum-needle — a tiny music finder
 - patch 16 — hum-needle — a tiny music finder
 - patch 17 — hum-needle — a tiny music finder
+- patch 18 — hum-needle — a tiny music finder
