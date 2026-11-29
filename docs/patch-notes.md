@@ -2,3 +2,4 @@
 - patch 1 — hum-needle — a tiny music finder
 - patch 2 — hum-needle — a tiny music finder
 - patch 3 — hum-needle — a tiny music finder
+- patch 4 — hum-needle — a tiny music finder
