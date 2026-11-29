@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>hum-needle — a tiny music finder</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>hum-needle <span class="dot">♪</span></h1>
+  <p class="tagline">a tiny music finder for songs you almost remember.</p>
+  <nav class="lang"><button data-lang="en" class="on">en</button><button data-lang="de">de</button></nav>
+</header>
+
+<main>
+  <section class="searchbar">
+    <input id="q" type="search" placeholder="song title or artist…" autocomplete="off">
+    <button id="go" class="primary">search</button>
+  </section>
+
+  <section class="dropzone" id="drop">
+    <p data-i="drop">or drop an audio file here — needle reads its tags or filename</p>
+    <input id="file" type="file" accept="audio/*">
+  </section>
+
+  <p id="status" class="status"></p>
+  <div id="results" class="results"></div>
+</main>
+
+<footer>
+  <p>search &amp; previews via the itunes search api · files never leave your browser · <span data-i="disc">not a fingerprinting service</span></p>
+</footer>
+
+<audio id="player" controls hidden></audio>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jsmediatags/3.9.5/jsmediatags.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
