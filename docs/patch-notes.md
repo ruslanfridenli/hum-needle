@@ -24,3 +24,4 @@
 - patch 23 — hum-needle — a tiny music finder
 - patch 24 — hum-needle — a tiny music finder
 - patch 25 — hum-needle — a tiny music finder
+- patch 26 — hum-needle — a tiny music finder
