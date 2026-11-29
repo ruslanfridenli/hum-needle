@@ -42,3 +42,4 @@
 - patch 41 — hum-needle — a tiny music finder
 - patch 42 — hum-needle — a tiny music finder
 - patch 43 — hum-needle — a tiny music finder
+- patch 44 — hum-needle — a tiny music finder
