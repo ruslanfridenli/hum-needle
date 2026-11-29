@@ -104,3 +104,6 @@
 - patch 103 — hum-needle — a tiny music finder
 - patch 104 — hum-needle — a tiny music finder
 - patch 105 — hum-needle — a tiny music finder
+- patch 106 — hum-needle — a tiny music finder
+- patch 1 — hum-needle — a tiny music finder
+- patch 2 — hum-needle — a tiny music finder
