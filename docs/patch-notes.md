@@ -116,3 +116,4 @@
 - patch 109 — hum-needle — a tiny music finder
 - patch 110 — hum-needle — a tiny music finder
 - patch 8 — hum-needle — a tiny music finder
+- patch 9 — hum-needle — a tiny music finder
