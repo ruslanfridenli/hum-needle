@@ -4,3 +4,4 @@
 - patch 3 — hum-needle — a tiny music finder
 - patch 4 — hum-needle — a tiny music finder
 - patch 5 — hum-needle — a tiny music finder
+- patch 6 — hum-needle — a tiny music finder
