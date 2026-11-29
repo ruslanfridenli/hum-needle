@@ -98,3 +98,4 @@
 - patch 97 — hum-needle — a tiny music finder
 - patch 98 — hum-needle — a tiny music finder
 - patch 99 — hum-needle — a tiny music finder
+- patch 100 — hum-needle — a tiny music finder
