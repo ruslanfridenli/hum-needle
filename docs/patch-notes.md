@@ -58,3 +58,4 @@
 - patch 57 — hum-needle — a tiny music finder
 - patch 58 — hum-needle — a tiny music finder
 - patch 59 — hum-needle — a tiny music finder
+- patch 60 — hum-needle — a tiny music finder
