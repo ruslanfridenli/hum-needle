@@ -31,3 +31,4 @@
 - patch 30 — hum-needle — a tiny music finder
 - patch 31 — hum-needle — a tiny music finder
 - patch 32 — hum-needle — a tiny music finder
+- patch 33 — hum-needle — a tiny music finder
