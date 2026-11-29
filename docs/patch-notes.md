@@ -66,3 +66,4 @@
 - patch 65 — hum-needle — a tiny music finder
 - patch 66 — hum-needle — a tiny music finder
 - patch 67 — hum-needle — a tiny music finder
+- patch 68 — hum-needle — a tiny music finder
