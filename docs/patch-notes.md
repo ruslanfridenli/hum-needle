@@ -8,3 +8,4 @@
 - patch 7 — hum-needle — a tiny music finder
 - patch 8 — hum-needle — a tiny music finder
 - patch 9 — hum-needle — a tiny music finder
+- patch 10 — hum-needle — a tiny music finder
