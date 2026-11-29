@@ -28,3 +28,4 @@
 - patch 27 — hum-needle — a tiny music finder
 - patch 28 — hum-needle — a tiny music finder
 - patch 29 — hum-needle — a tiny music finder
+- patch 30 — hum-needle — a tiny music finder
