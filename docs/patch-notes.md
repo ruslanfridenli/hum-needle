@@ -50,3 +50,4 @@
 - patch 49 — hum-needle — a tiny music finder
 - patch 50 — hum-needle — a tiny music finder
 - patch 51 — hum-needle — a tiny music finder
+- patch 52 — hum-needle — a tiny music finder
