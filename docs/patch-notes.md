@@ -90,3 +90,4 @@
 - patch 89 — hum-needle — a tiny music finder
 - patch 90 — hum-needle — a tiny music finder
 - patch 91 — hum-needle — a tiny music finder
+- patch 92 — hum-needle — a tiny music finder
