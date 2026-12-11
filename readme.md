@@ -1,6 +1,6 @@
 # hum-needle — a tiny music finder
 
-Search songs by title or artist via the iTunes API, or drop in an audio file and let needle read its embedded tags (jsmediatags) — filename fallback included. In-page preview playback, dependency-free static build.
+search songs by title or artist via the itunes api, or drop in an audio file and let needle read its embedded tags (jsmediatags) — filename fallback included. in-page preview playback, dependency-free static build.
 
 <div align="center">
 
@@ -8,13 +8,13 @@ Search songs by title or artist via the iTunes API, or drop in an audio file and
 ![stack](https://img.shields.io/badge/stack-html%2Fcss%2Fjs-orange)
 ![pages](https://img.shields.io/badge/github%20pages-live-brightgreen)
 
-**[Live Demo](https://ruslanfridenli.github.io/hum-needle/)** · **[Deutsch ↓](#-deutsch)**
+**[live demo](https://ruslanfridenli.github.io/hum-needle/)** · **[deutsch ↓](#-deutsch)**
 
 </div>
 
 ---
 
-## Screenshots
+## screenshots
 
 ![desktop-main.png](docs/screenshots/desktop-main.png)
 
@@ -22,16 +22,16 @@ Search songs by title or artist via the iTunes API, or drop in an audio file and
 
 ![mobile-main.png](docs/screenshots/mobile-main.png)
 
-## Features
+## features
 
-- Live song search via the iTunes Search API
-- Audio file tag reading with jsmediatags
-- Filename fallback when tags are missing
-- In-page preview playback, no downloads
-- Drag & drop support
-- English/German interface
+- live song search via the itunes search api
+- audio file tag reading with jsmediatags
+- filename fallback when tags are missing
+- in-page preview playback, no downloads
+- drag & drop support
+- english/german interface
 
-## Local development
+## local development
 
 ```bash
 git clone https://github.com/ruslanfridenli/hum-needle.git
@@ -40,26 +40,26 @@ cd hum-needle
 npx serve .
 ```
 
-No build step, no dependencies — pure static site.
+no build step, no dependencies — pure static site.
 
 ---
 
-## 🇩🇪 Deutsch
+## 🇩🇪 deutsch
 
 ### hum-needle — ein winziger musik-finder
 
-Songs per Titel oder Interpret über die iTunes-API suchen oder eine Audiodatei ablegen — needle liest die eingebetteten Tags (jsmediatags), mit Dateinamen-Fallback. Preview-Wiedergabe direkt in der Seite,dependency-freier statischer Build.
+songs per titel oder interpret über die itunes-api suchen oder eine audiodatei ablegen — needle liest die eingebetteten tags (jsmediatags), mit dateinamen-fallback. preview-wiedergabe direkt in der seite,dependency-freier statischer build.
 
-### Funktionen
+### funktionen
 
-- Live-Suche über die iTunes Search API
-- Audiodatei-Tags werden mit jsmediatags gelesen
-- Dateinamen-Fallback ohne lesbare Tags
-- Vorschau-Wiedergabe ohne Downloads
-- Drag & Drop inklusive
-- Englische/deutsche Oberfläche
+- live-suche über die itunes search api
+- audiodatei-tags werden mit jsmediatags gelesen
+- dateinamen-fallback ohne lesbare tags
+- vorschau-wiedergabe ohne downloads
+- drag & drop inklusive
+- englische/deutsche oberfläche
 
-### Lokale Entwicklung
+### lokale entwicklung
 
 ```bash
 git clone https://github.com/ruslanfridenli/hum-needle.git
@@ -67,18 +67,14 @@ cd hum-needle
 npx serve .
 ```
 
-Reine statische Seite — kein Build-Schritt, keine Abhängigkeiten.
+reine statische seite — kein build-schritt, keine abhängigkeiten.
 
 ---
 
-## ☕ Support / Unterstützen
+## ☕ support / unterstützen
 
-Wenn dir diese Website beim Lernen hilft, würde mir eine Spende sehr viel bedeuten und dabei helfen, sie weiterzuentwickeln. Alternativ kannst du das Projekt mit einem Stern im github repo unterstützen. Vielen Dank!
-
-- Solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
-- Ethereum: `0x9c4fE1B2e9a1A9c22312c8296BB088Ca0e8F1B4e`
-- Bitcoin: `bc1p2jltk9ya9kyzv35d8kxn7mmg9jqkx66cqtgzqwe75zlr4v9jk4hsv468q7`
+- solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
 
 ---
 
-Made with care. Feedback welcome via issues.
+made with care. feedback welcome via issues.
